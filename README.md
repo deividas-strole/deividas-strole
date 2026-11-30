@@ -30,3 +30,19 @@ Check out my repositories to see what I'm building.
 ---
 
 **Deividas Strole** | Full-Stack Developer | Open to collaboration and exciting projects!
+
+<p align="left">
+  <a href="https://academy.claude.com/verify/c846770a1d1cfc213ef832bf59ddf802"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/ai-fluency-framework-foundations.webp" alt="Claude Academy course completion badge: AI Fluency: Framework and Foundations" width="145"></a>
+  <a href="https://academy.claude.com/verify/bcaa315693964b70cd42c2a89d61c081"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/ai-capabilities-and-limitations.webp" alt="Claude Academy course completion badge: AI Capabilities and Limitations" width="145"></a>
+  <a href="https://academy.claude.com/verify/31626626e89977c457bad71ea0370de9"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/building-effective-human-agent-teams.webp" alt="Claude Academy course completion badge: Building Effective Human-Agent Teams (Beta)" width="145"></a>
+  <a href="https://academy.claude.com/verify/0e48e9c60e601d5c58084cbf33b49f46"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/claude-code-in-action.webp" alt="Claude Academy course completion badge: Claude Code in Action" width="145"></a>
+  <a href="https://academy.claude.com/verify/3714b381029aee11759f78a982347319"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/introduction-to-model-context-protocol.webp" alt="Claude Academy course completion badge: Introduction to Model Context Protocol" width="145"></a>
+</p>
+
+<p align="left">
+  <a href="https://academy.claude.com/verify/fcf98dc7f110ef1676b6ed4cfeff3afe"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/model-context-protocol-advanced-topics.webp" alt="Claude Academy course completion badge: Model Context Protocol: Advanced Topics" width="145"></a>
+  <a href="https://academy.claude.com/verify/96b9da8850b3464d1e42e624b5c976c3"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/deploying-claude-enterprise-with-confidence.webp" alt="Claude Academy course completion badge: Deploying Claude Enterprise with Confidence: The Five Decisions That Shape Your Rollout" width="145"></a>
+  <a href="https://academy.claude.com/verify/65f95036f12d0b508a3693c1a3974608"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/tool-use-with-the-messages-api.webp" alt="Claude Academy course completion badge: Tool Use with the Messages API" width="145"></a>
+  <a href="https://academy.claude.com/verify/11e18bba6de5e3c29e94d0efcaee891c"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/introduction-to-evals.webp" alt="Claude Academy course completion badge: Introduction to Evals" width="145"></a>
+  <a href="https://academy.claude.com/verify/dd344430b58d65d765a2beb0d747a735"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/introduction-to-claude-cowork.webp" alt="Claude Academy course completion badge: Introduction to Claude Cowork" width="145"></a>
+</p>
