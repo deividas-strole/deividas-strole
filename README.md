@@ -66,14 +66,14 @@ Check out my repositories to see what I'm building.
 ### OpenAI Academy (3)
 
 <p align="left">
-  <a href="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/get-started-with-codex.webp"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/get-started-with-codex.webp" alt="OpenAI Academy badge: Get Started with Codex" width="145"></a>
-  <a href="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/use-case-discovery-and-solution-scoping.webp"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/use-case-discovery-and-solution-scoping.webp" alt="OpenAI Academy badge: Use Case Discovery and Solution Scoping" width="145"></a>
-  <a href="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/ai-foundations.webp"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/ai-foundations.webp" alt="OpenAI Academy badge: AI Foundations" width="145"></a>
+  <a href="https://oaiacademy.credential.net/f2a00f67-8f1a-4cd3-a5cf-ab7063f1494b#acc.8m9JIK5v"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/get-started-with-codex.webp" alt="OpenAI Academy badge: Get Started with Codex" width="145"></a>
+  <a href="https://oaiacademy.credential.net/659f086f-f833-4c51-97c7-c40bd54c6133#acc.OblTrA8Q"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/use-case-discovery-and-solution-scoping.webp" alt="OpenAI Academy badge: Use Case Discovery and Solution Scoping" width="145"></a>
+  <a href="https://oaiacademy.credential.net/f12fce48-9ea0-4073-b5c1-f9bdb958faf6#acc.nU3gyMJl"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/openai/ai-foundations.webp" alt="OpenAI Academy badge: AI Foundations" width="145"></a>
 </p>
 
 ### Google Cloud (2)
 
 <p align="left">
-  <a href="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/introduction-to-generative-ai.webp"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/introduction-to-generative-ai.webp" alt="Google Cloud badge: Introduction to Generative AI" width="145"></a>
-  <a href="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/mlops-for-generative-ai.webp"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/mlops-for-generative-ai.webp" alt="Google Cloud badge: Machine Learning Operations (MLOps) for Generative AI" width="145"></a>
+  <a href="https://www.skills.google/public_profiles/edf9da36-7210-4058-aa4f-8eb7e724068a/badges/30040961"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/introduction-to-generative-ai.webp" alt="Google Cloud badge: Introduction to Generative AI" width="145"></a>
+  <a href="https://www.skills.google/public_profiles/edf9da36-7210-4058-aa4f-8eb7e724068a/badges/30041093"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/google/mlops-for-generative-ai.webp" alt="Google Cloud badge: Machine Learning Operations (MLOps) for Generative AI" width="145"></a>
 </p>
