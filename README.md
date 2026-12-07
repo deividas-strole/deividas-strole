@@ -31,7 +31,9 @@ Check out my repositories to see what I'm building.
 
 **Deividas Strole** | Full-Stack Developer | Open to collaboration and exciting projects!
 
-## AI Learning Credentials (28)
+## AI Certifications & Credentials (28)
+
+28 AI certifications and credentials from Anthropic, OpenAI Academy, and Google Cloud, covering AI development, integration, automation, evaluation, and responsible AI adoption.
 
 <p align="left">
   <a href="https://academy.claude.com/verify/c846770a1d1cfc213ef832bf59ddf802"><img src="https://raw.githubusercontent.com/deividas-strole/deividas-strole.github.io/main/public/images/certifications/anthropic/ai-fluency-framework-foundations.webp" alt="Claude Academy course completion badge: AI Fluency: Framework and Foundations" width="145" height="106"></a>
